@@ -1,0 +1,8 @@
+# Seeds for failure cases proptest has generated in the past. It is
+# automatically read and these particular cases re-run before any
+# novel cases are generated.
+#
+# It is recommended to check this file in to source control so that
+# everyone who runs the test benefits from these saved cases.
+cc f6b8aab97fd8a4bbacc43417b84ae942d20b975d057beb69431b1cd3944916b4 # shrinks to value = ById({0: Unit})
+cc e06f584533cb1ccca6d46d3f4ab38461af026ef1f81f2ee8b965c614547224f6 # shrinks to value = ById({0: Single(inf)})

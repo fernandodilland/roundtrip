@@ -1,0 +1,34 @@
+[package]
+name = "roundtrip"
+version = "1.0.0"
+edition = "2024"
+rust-version = "1.88"
+description = "Tests that a serde type survives JSON, CBOR, MessagePack, bincode and postcard, and says which field does not"
+authors = ["Fernando Dilland"]
+license = "MIT"
+repository = "https://github.com/fernandodilland/roundtrip"
+documentation = "https://docs.rs/roundtrip"
+readme = "README.md"
+keywords = ["serde", "testing", "bincode", "postcard", "serialization"]
+categories = ["development-tools::testing", "encoding"]
+exclude = [".github/", "docs/"]
+
+[dependencies]
+serde = "1"
+
+[dev-dependencies]
+bincode = "1"
+ciborium = "0.2"
+postcard = { version = "1", features = ["use-std"] }
+proptest = "1"
+rmp-serde = "1"
+serde = { version = "1", features = ["derive"] }
+serde_bytes = "0.11"
+serde_json = { version = "1", features = ["float_roundtrip"] }
+
+[lints.rust]
+missing_docs = "warn"
+unsafe_code = "forbid"
+
+[lints.clippy]
+pedantic = { level = "warn", priority = -1 }
