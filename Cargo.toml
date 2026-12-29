@@ -17,7 +17,7 @@ exclude = [".github/", "docs/"]
 serde = "1"
 
 [dev-dependencies]
-bincode = "1"
+bincode = "3"
 ciborium = "0.2"
 postcard = { version = "1", features = ["use-std"] }
 proptest = "1"
